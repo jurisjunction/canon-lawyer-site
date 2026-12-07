@@ -191,6 +191,11 @@ Scores and recordings that belong to the essays, public domain (CC0 1.0) with th
 - [on-these-two-hang.club.strudel.js](https://www.canon-lawyer.ca/assets/music/on-these-two-hang.club.strudel.js): the score, as code: paste it into https://strudel.cc and press play
 - [on-these-two-hang.long.strudel.js](https://www.canon-lawyer.ca/assets/music/on-these-two-hang.long.strudel.js): the score, as code: paste it into https://strudel.cc and press play
 - [on-these-two-hang.strudel.js](https://www.canon-lawyer.ca/assets/music/on-these-two-hang.strudel.js): the score, as code: paste it into https://strudel.cc and press play
+- [populus-sion-leaping-mix.flac](https://www.canon-lawyer.ca/assets/music/populus-sion-leaping-mix.flac): a recording of the score (lossless FLAC)
+- [populus-sion-leaping-mix.jpg](https://www.canon-lawyer.ca/assets/music/populus-sion-leaping-mix.jpg): the video's poster frame
+- [populus-sion-leaping-mix.mp3](https://www.canon-lawyer.ca/assets/music/populus-sion-leaping-mix.mp3): a recording of the score (MP3)
+- [populus-sion-leaping-mix.mp4](https://www.canon-lawyer.ca/assets/music/populus-sion-leaping-mix.mp4): the video (MP4)
+- [populus-sion-leaping-mix.ogg](https://www.canon-lawyer.ca/assets/music/populus-sion-leaping-mix.ogg): a recording of the score (Ogg Vorbis)
 - [populus-sion.club.strudel.js](https://www.canon-lawyer.ca/assets/music/populus-sion.club.strudel.js): the score, as code: paste it into https://strudel.cc and press play
 - [populus-sion.strudel.js](https://www.canon-lawyer.ca/assets/music/populus-sion.strudel.js): the score, as code: paste it into https://strudel.cc and press play
 - [sam.mjs](https://www.canon-lawyer.ca/assets/music/sam.mjs)
