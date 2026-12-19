@@ -10,7 +10,7 @@ DOC.md is the reflection as markdown, as the doc's own Export (Markdown) gives i
     Nov 18, 2026 · @Richard Verver          (the byline: optional; its date is used)
     The lead, one paragraph.
     ## A section
-    Paragraphs, with *italics*, **bold** and [links](/music/#somewhere).
+    Paragraphs, with *italics*, **bold**, `code` and [links](/music/#somewhere).
     > An indented quotation (one paragraph per line)
     - a list
     ## To watch                              (optional: a note in the small type)
@@ -83,6 +83,7 @@ def curly(s):
 
 
 def emph(s):
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
     s = re.sub(r"(?<![\w_])_(?!\s)(.+?)(?<!\s)_(?![\w_])", r"<em>\1</em>", s)
@@ -90,7 +91,7 @@ def emph(s):
 
 
 def inline(s):
-    """markdown to HTML for one block of text: escapes, links, curly quotes, emphasis"""
+    """markdown to HTML for one block of text: escapes, links, curly quotes, code, emphasis"""
     s = re.sub(r"\\(.)", lambda m: ESC.get(m.group(1), m.group(1)), s)
     out, pos = [], 0
     for m in re.finditer(r"\[([^\]]+)\]\(([^)\s]+)\)", s):
