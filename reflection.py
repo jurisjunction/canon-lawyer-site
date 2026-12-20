@@ -10,7 +10,9 @@ DOC.md is the reflection as markdown, as the doc's own Export (Markdown) gives i
     Nov 18, 2026 · @Richard Verver          (the byline: optional; its date is used)
     The lead, one paragraph.
     ## A section
-    Paragraphs, with *italics*, **bold**, `code` and [links](/music/#somewhere).
+    Paragraphs, with *italics*, **bold**, `code` and [links](/music/#somewhere)
+    (a doc drops a link that is not a whole address: write https://www.canon-lawyer.ca/music/#somewhere
+    there, and it is made relative here).
     > An indented quotation (one paragraph per line)
     - a list
     ## To watch                              (optional: a note in the small type)
@@ -97,7 +99,9 @@ def inline(s):
     for m in re.finditer(r"\[([^\]]+)\]\(([^)\s]+)\)", s):
         out.append(emph(curly(html.escape(s[pos:m.start()], quote=False))))
         text = emph(curly(html.escape(m.group(1), quote=False)))
-        out.append(f'<a href="{html.escape(m.group(2))}">{text}</a>')
+        # a doc keeps only whole addresses: a link to this site is written whole there, and made relative here
+        href = re.sub(r"^https?://(www\.)?canon-lawyer\.ca(?=/)", "", m.group(2))
+        out.append(f'<a href="{html.escape(href)}">{text}</a>')
         pos = m.end()
     out.append(emph(curly(html.escape(s[pos:], quote=False))))
     return "".join(out).translate(str.maketrans(UNESC))
@@ -333,7 +337,7 @@ register: {a.register}
     entry = f'''      <li>
         <p class="reg">{html.escape(eyebrow, quote=False)} · {month}</p>
         <h2><a href="{path}">{inline(title)}</a></h2>
-        <p>{html.escape(blurb, quote=False)}</p>
+        <p>{inline(blurb)}</p>
         <p class="more"><a href="{path}">Read the reflection →</a></p>
       </li>
 '''
