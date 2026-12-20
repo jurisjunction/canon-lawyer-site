@@ -51,6 +51,7 @@ Every essay under /essays/ and every page of the homeschool curriculum is dedica
 - [The Beginning of Sorrows](https://www.canon-lawyer.ca/reflections/the-beginning-of-sorrows/): The end of Mark 13, for the First Sunday of Advent, Year B. A porter told to stay awake; the lights of heaven, the first clocks, put out; birth pangs, not sorrows; the four watches kept as the Passion night, and a man shown; Ignatius on the road to the beasts, who would become a human being; Irenaeus and the image shown; a Red Wednesday poster turned over; and the chants of Ad te levavi. A layman's reflection, in the prophets' register, with its liberties marked. PDF: https://www.canon-lawyer.ca/reflections/the-beginning-of-sorrows/the-beginning-of-sorrows.pdf
 - [A Highway for Our God](https://www.canon-lawyer.ca/reflections/a-highway-for-our-god/): Isaiah 40 and Mark 1, for the Second Sunday of Advent, Year B. A pardon spoken before the shovels; a highway graded in both directions; a nursery made ready for a child no one can make; a sword folded in the forge; a city seen from the height of its smallest citizen; the voice that must decrease; and the chants of Populus Sion. A layman's reflection. PDF: https://www.canon-lawyer.ca/reflections/a-highway-for-our-god/a-highway-for-our-god.pdf
 - [The Record of John](https://www.canon-lawyer.ca/reflections/the-record-of-john/): Isaiah 61 and John 1, for the Third Sunday of Advent, Year B. A deposition taken in the wilderness; three questions, and the company of the Transfiguration; a witness who will not testify in his own cause; one standing among them, unknown; the one who comes behind; a jubilee; the friend of the bridegroom; and the chants of Gaudete. A layman's reflection. PDF: https://www.canon-lawyer.ca/reflections/the-record-of-john/the-record-of-john.pdf
+- [He Will Make Thee an House](https://www.canon-lawyer.ca/reflections/he-will-make-thee-an-house/): 2 Samuel 7 and Luke 1, for the Fourth Sunday of Advent, Year B. A house of cedar, offered and kindly declined; a house promised instead, and made of a family; a girl overshadowed like the tent; the ark carried up into the hill country; a procession of houses; the burned house and the dew; a city with no temple in it; and the chants of Rorate. A layman's reflection. PDF: https://www.canon-lawyer.ca/reflections/he-will-make-thee-an-house/he-will-make-thee-an-house.pdf
 
 ## Colloquies
 
@@ -206,6 +207,14 @@ Scores and recordings that belong to the essays, public domain (CC0 1.0) with th
 - [populus-sion-leaping-mix.ogg](https://www.canon-lawyer.ca/assets/music/populus-sion-leaping-mix.ogg): a recording of the score (Ogg Vorbis)
 - [populus-sion.club.strudel.js](https://www.canon-lawyer.ca/assets/music/populus-sion.club.strudel.js): the score, as code: paste it into https://strudel.cc and press play
 - [populus-sion.strudel.js](https://www.canon-lawyer.ca/assets/music/populus-sion.strudel.js): the score, as code: paste it into https://strudel.cc and press play
+- [rorate-mary-mix.flac](https://www.canon-lawyer.ca/assets/music/rorate-mary-mix.flac): a recording of the score (lossless FLAC)
+- [rorate-mary-mix.jpg](https://www.canon-lawyer.ca/assets/music/rorate-mary-mix.jpg): the video's poster frame
+- [rorate-mary-mix.mp3](https://www.canon-lawyer.ca/assets/music/rorate-mary-mix.mp3): a recording of the score (MP3)
+- [rorate-mary-mix.mp4](https://www.canon-lawyer.ca/assets/music/rorate-mary-mix.mp4): the video (MP4)
+- [rorate-mary-mix.ogg](https://www.canon-lawyer.ca/assets/music/rorate-mary-mix.ogg): a recording of the score (Ogg Vorbis)
+- [rorate.club-mary.strudel.js](https://www.canon-lawyer.ca/assets/music/rorate.club-mary.strudel.js): the score, as code: paste it into https://strudel.cc and press play
+- [rorate.club.strudel.js](https://www.canon-lawyer.ca/assets/music/rorate.club.strudel.js): the score, as code: paste it into https://strudel.cc and press play
+- [rorate.strudel.js](https://www.canon-lawyer.ca/assets/music/rorate.strudel.js): the score, as code: paste it into https://strudel.cc and press play
 - [sam.mjs](https://www.canon-lawyer.ca/assets/music/sam.mjs)
 - [soap-by-its-causes-club-mix.flac](https://www.canon-lawyer.ca/assets/music/soap-by-its-causes-club-mix.flac): a recording of the score (lossless FLAC)
 - [soap-by-its-causes-club-mix.jpg](https://www.canon-lawyer.ca/assets/music/soap-by-its-causes-club-mix.jpg): the video's poster frame
